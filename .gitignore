@@ -1,0 +1,15 @@
+# فایل‌های موقت PyInstaller
+build/
+dist/
+__pycache__/
+*.spec
+
+# فایل‌های بزرگ مدل (اختیاری)
+# models/myvectz.ep
+# models/myle.ep
+# models/mysvmc.ep
+
+# فایل‌های موقت پایتون
+*.pyc
+*.pyo
+*.pyd
